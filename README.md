@@ -29,10 +29,7 @@
 | --- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | 1   | 課程導論與AI發展史                   | 課程大綱、評量方式解說；GenAI基本觀念；回顧AI發展史中的重要里程碑，辨析人工智慧、機器學習與生成式AI的關聯，並探討全球GenAI的發展現況。                                                                   | —                                               |
 | 2   | Prompt & Context Engineering | Tokens、Parameters與Quantization基礎觀念；系統性學習如何設計有效的提示（Prompt），並探討如何建構與管理上下文（Context）以引導LLM產出精準、期望的結果。                                            | —                                               |
-| 3   | 檢索增強生成（RAG）                  | 檢索增強生成（RAG）的核心原理與架構（indexing/chunking、檢索、reranking、agentic RAG）；以RAG概念創造LLM知識庫的AI系統，以緩解模型知識過時與幻覺問題。 |- 雲端LLM介紹（含訂閱及API使用量）
-- 地端inference server介紹
-- OpenRouter 等 LLM 中介服務
-- Bifrost 等 API Gateway |
+| 3   | 檢索增強生成（RAG）                  | 檢索增強生成（RAG）的核心原理與架構（indexing/chunking、檢索、reranking、agentic RAG）；以RAG概念創造LLM知識庫的AI系統，以緩解模型知識過時與幻覺問題。 | - 雲端LLM介紹（含訂閱及API使用量）<br>- 地端inference server介紹<br>- OpenRouter 等 LLM 中介服務<br>- Bifrost 等 API Gateway |
 | 4   | LLM Benchmark                | 大模型評測基準（LLM Benchmark）：從「感覺這家模型比較強」的直覺，轉向「數據如何定義強弱」的科學觀察。                                                                                    | 每週探討結合評估工具與基準實作                                                                            |
 | 5   | AI Agent & MCP               | 探討AI Agent的運作原理（LLM core、reasoning、memory、tools、environment）；使用API連結外部工具創造Agentic AI；MCP協議與工具呼叫。                                             | 每週探討結合Agent工具呼叫與MCP協議實務                                                                    |
 | 6   | Agent設計模式與框架                 | Workflow vs. Agent的設計模式；五種可組合的workflow模式；ReAct、Reflexion、CodeAct、ReWOO等推理與行動模式；框架實作（DSPy、LangGraph）。                                         | 每週探討結合不同推理模式（ReAct、Reflexion等）的實作演翔                                                  |
